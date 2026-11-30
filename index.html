@@ -3,344 +3,247 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lifetime Coffee — кав'ярня з душею | Набережний квартал-2, Вінниця</title>
-  <meta name="description" content="Lifetime — інноваційна кав'ярня з душею у Вінниці. Контроль смаку у кожній чашці, свіжі десерти, курс бариста та консалтинг кав'ярень. Набережний квартал-2, вул. Чорновола, 29.">
-  <meta name="theme-color" content="#0b1a13">
-  <meta property="og:title" content="Lifetime Coffee — кав'ярня з душею">
-  <meta property="og:description" content="Контроль смаку у кожній чашці. Набережний квартал-2, Вінниця.">
+  <title>Lifetime — час, який варто смакувати · Кав'ярня у Вінниці</title>
+  <meta name="description" content="Lifetime — інноваційна кав'ярня з душею у Вінниці. Контроль смаку у кожній чашці, десерти, курс бариста та консалтинг кав'ярень. Набережний квартал-2, вул. Чорновола, 29.">
+  <meta name="theme-color" content="#efe7d6">
+  <meta property="og:title" content="Lifetime — час, який варто смакувати">
+  <meta property="og:description" content="Кав'ярня з душею. Набережний квартал-2, Вінниця.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="uk_UA">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;500;600;700&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "CafeOrCoffeeShop",
     "name": "Lifetime Coffee",
     "description": "Інноваційна кав'ярня з душею. Контроль смаку у кожній чашці.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "вул. Чорновола, 29 (Набережний квартал-2, секція 2)",
-      "addressLocality": "Вінниця",
-      "addressCountry": "UA"
-    },
+    "address": {"@type": "PostalAddress", "streetAddress": "вул. Чорновола, 29 (Набережний квартал-2, секція 2)", "addressLocality": "Вінниця", "addressCountry": "UA"},
     "openingHoursSpecification": [
       {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "21:00"},
       {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "21:00"}
     ],
-    "servesCuisine": ["Кава", "Чай", "Десерти"],
     "sameAs": ["https://www.instagram.com/lifetime.coffee.vn/", "https://www.threads.com/@lifetime.coffee.vn"]
   }
   </script>
 </head>
 <body>
 
-<header class="header" id="top">
-  <div class="container header__inner">
-    <a href="#top" class="brand" aria-label="Lifetime Coffee — на початок">
-      <img src="assets/logo.svg" alt="" width="44" height="44">
-      <span class="brand__name">Life<span>time</span></span>
-    </a>
-    <nav class="nav" id="nav" aria-label="Головне меню">
-      <a href="#about">Про нас</a>
-      <a href="#menu">Меню</a>
-      <a href="#academy">Курс бариста</a>
-      <a href="#reviews">Відгуки</a>
-      <a href="#contacts">Контакти</a>
-      <a href="https://www.instagram.com/lifetime.coffee.vn/" class="btn btn--small btn--gold nav__cta" target="_blank" rel="noopener">Instagram</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
+<svg class="grain" aria-hidden="true"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+
+<header class="top">
+  <a href="#" class="logo" aria-label="Lifetime — на початок">
+    <img src="assets/logo.svg" alt="" width="40" height="40">
+    <span>Lifetime</span>
+  </a>
+  <nav class="menu-nav" id="nav" aria-label="Розділи">
+    <a href="#day"><small>01</small>День</a>
+    <a href="#menu"><small>02</small>Меню</a>
+    <a href="#keys"><small>03</small>Навчання</a>
+    <a href="#notes"><small>04</small>Відгуки</a>
+    <a href="#visit"><small>05</small>Як знайти</a>
+  </nav>
+  <div class="top__clock" aria-live="off"><span id="miniTime">--:--</span> Вінниця</div>
+  <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
 </header>
 
 <main>
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero__glow" aria-hidden="true"></div>
-    <div class="container hero__inner">
-      <div class="hero__text reveal">
-        <p class="eyebrow"><span class="status" id="status"><i></i><b>Відчинено</b></span> Набережний квартал-2 · Вінниця</p>
-        <h1>Інноваційна кав'ярня <em>з душею</em></h1>
-        <p class="lead">Контроль смаку у кожній чашці. Якісна кава, ароматний чай і свіжі десерти у просторі, куди хочеться повертатися знову й знову.</p>
-        <div class="hero__actions">
-          <a href="#menu" class="btn btn--gold">Дивитися меню</a>
-          <a href="https://www.google.com/maps/dir/?api=1&destination=%D0%B2%D1%83%D0%BB.+%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B2%D0%BE%D0%BB%D0%B0+29+%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F" class="btn btn--ghost" target="_blank" rel="noopener">Прокласти маршрут</a>
-        </div>
-        <ul class="hero__facts">
-          <li><strong>8:00</strong><span>відкриваємось пн–сб</span></li>
-          <li><strong>430+</strong><span>історій в Instagram</span></li>
-          <li><strong>1 700</strong><span>друзів кав'ярні</span></li>
-        </ul>
-      </div>
-      <div class="hero__visual reveal" aria-hidden="true">
-        <div class="cup">
-          <svg viewBox="0 0 320 320">
-            <defs>
-              <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#f6dc8c"/><stop offset=".5" stop-color="#d4a73a"/><stop offset="1" stop-color="#8f6a1c"/>
-              </linearGradient>
-              <radialGradient id="coffee" cx=".5" cy=".45" r=".55">
-                <stop offset="0" stop-color="#c78a52"/><stop offset=".55" stop-color="#7a4a26"/><stop offset="1" stop-color="#3b2214"/>
-              </radialGradient>
-            </defs>
-            <circle cx="160" cy="160" r="150" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".35"/>
-            <circle cx="160" cy="160" r="128" fill="#0f261c" stroke="url(#gold)" stroke-width="2"/>
-            <circle cx="160" cy="160" r="104" fill="#f3ece0"/>
-            <circle cx="160" cy="160" r="92" fill="url(#coffee)"/>
-            <!-- latte art heart -->
-            <path d="M160 214c-30-22-52-40-52-64 0-16 12-28 27-28 11 0 20 6 25 15 5-9 14-15 25-15 15 0 27 12 27 28 0 24-22 42-52 64z" fill="#f3e2c7" opacity=".92"/>
-            <path d="M160 200c-18-14-32-25-32-40 0-9 7-16 16-16 7 0 13 4 16 10 3-6 9-10 16-10 9 0 16 7 16 16 0 15-14 26-32 40z" fill="url(#coffee)" opacity=".55"/>
-            <path d="M284 160h18a14 14 0 0 1 0 28h-24" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
-          </svg>
-          <span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span>
-        </div>
-        <div class="badge">
-          <img src="assets/logo.svg" alt="" width="56" height="56">
-          <div><strong>Lifetime</strong><span>since day one 💚</span></div>
-        </div>
+    <div class="hero__type">
+      <p class="hero__pre">Кав'ярня з душею · Набережний квартал-2</p>
+      <h1>
+        <span class="line">Life</span>
+        <span class="line line--out">time</span>
+      </h1>
+      <p class="hero__sub">Час, який варто <span class="hand">смакувати</span></p>
+      <div class="hero__row">
+        <a href="#menu" class="pill pill--ink">Меню</a>
+        <a href="#visit" class="pill">Як нас знайти ↘</a>
       </div>
     </div>
-    <a href="#about" class="scroll-hint" aria-label="Гортати вниз"><span></span></a>
-  </section>
 
-  <!-- MARQUEE -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span>Еспресо</span><i>✦</i><span>Капучино</span><i>✦</i><span>Айс лате</span><i>✦</i><span>Раф</span><i>✦</i><span>Матча</span><i>✦</i><span>Круасани</span><i>✦</i><span>Сінабони</span><i>✦</i><span>Чай</span><i>✦</i>
-      <span>Еспресо</span><i>✦</i><span>Капучино</span><i>✦</i><span>Айс лате</span><i>✦</i><span>Раф</span><i>✦</i><span>Матча</span><i>✦</i><span>Круасани</span><i>✦</i><span>Сінабони</span><i>✦</i><span>Чай</span><i>✦</i>
-    </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section class="section about" id="about">
-    <div class="container about__grid">
-      <div class="about__text reveal">
-        <p class="kicker">Про нас</p>
-        <h2>Історія, яку цікаво дізнаватись</h2>
-        <p>Кав'ярня <strong>LIFETIME</strong> має свою історію, свою душу і свій післясмак. Ми дійсно піклуємося, щоб ви смакували якісну та смачну каву у кожній чашці.</p>
-        <p>Нещодавно ми пройшли ребрендинг: новий вигляд, нові деталі, багато роботи й любові до дрібниць. Але атмосфера затишку, заради якої до нас повертаються, залишилась тією самою.</p>
-        <p class="signature">Ми завжди поруч… Далі буде.</p>
-      </div>
-      <div class="features reveal">
-        <article class="feature">
-          <div class="feature__icon"><svg viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V9zm13 1h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg></div>
-          <h3>Контроль смаку</h3>
-          <p>Кожна чашка — під пильним оком бариста: зерно, помел, температура, пропорції.</p>
-        </article>
-        <article class="feature">
-          <div class="feature__icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
-          <h3>Кав'ярня з душею</h3>
-          <p>Затишний простір, де можна сидіти годинами, працювати, зустрічатись і просто видихнути.</p>
-        </article>
-        <article class="feature">
-          <div class="feature__icon"><svg viewBox="0 0 24 24"><path d="M4 14c0-4 3.5-7 8-7s8 3 8 7H4zM3 14h18M7 18h10"/><path d="M12 4v3"/></svg></div>
-          <h3>Свіжі десерти</h3>
-          <p>Хрусткі круасани, ароматні сінабони, ніжні тортики — солоденьке на будь-який смак.</p>
-        </article>
-        <article class="feature">
-          <div class="feature__icon"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/></svg></div>
-          <h3>Інновації</h3>
-          <p>Слідкуємо за кавовими трендами та регулярно додаємо нові авторські напої.</p>
-        </article>
-      </div>
+    <div class="hero__clock">
+      <svg viewBox="0 0 400 400" class="clock" role="img" aria-label="Годинник, що показує поточний час у Вінниці">
+        <defs>
+          <path id="ring" d="M200,200 m-176,0 a176,176 0 1,1 352,0 a176,176 0 1,1 -352,0"/>
+        </defs>
+        <g class="clock__ring">
+          <text><textPath href="#ring" startOffset="0" textLength="1100" lengthAdjust="spacing">ІННОВАЦІЙНА КАВ'ЯРНЯ З ДУШЕЮ ✦ КОНТРОЛЬ СМАКУ У КОЖНІЙ ЧАШЦІ ✦ ВІННИЦЯ ✦ </textPath></text>
+        </g>
+        <circle cx="200" cy="200" r="150" class="clock__face"/>
+        <g id="ticks"></g>
+        <g class="clock__labels">
+          <text x="200" y="88">12</text>
+          <text x="318" y="208">3</text>
+          <text x="200" y="326">6</text>
+          <text x="82" y="208">9</text>
+        </g>
+        <!-- cup in the middle -->
+        <g class="clock__cup" transform="translate(200 238)">
+          <path d="M-22 -14h44v10a22 22 0 0 1-22 22h0a22 22 0 0 1-22-22z"/>
+          <path d="M22 -8h6a7 7 0 0 1 0 14h-7" fill="none"/>
+        </g>
+        <line id="hHand" x1="200" y1="200" x2="200" y2="125" class="hand-h"/>
+        <line id="mHand" x1="200" y1="200" x2="200" y2="85" class="hand-m"/>
+        <line id="sHand" x1="200" y1="215" x2="200" y2="70" class="hand-s"/>
+        <circle cx="200" cy="200" r="6" class="clock__pin"/>
+      </svg>
+      <div class="sticker" id="sticker"><b>Відчинено</b><span>до 21:00</span></div>
     </div>
   </section>
 
-  <!-- MENU -->
-  <section class="section menu" id="menu">
-    <div class="container">
-      <div class="section__head reveal">
-        <p class="kicker">Меню</p>
-        <h2>Що смакуємо сьогодні?</h2>
-        <p class="muted">Актуальні ціни та сезонні позиції уточнюйте у бариста — ми часто радуємо новинками.</p>
-      </div>
+  <!-- MANIFESTO -->
+  <section class="manifesto" id="manifesto">
+    <p class="label">( про нас )</p>
+    <p class="manifesto__text" id="manifestoText">Кав'ярня Lifetime має свою історію, свою душу і свій післясмак. Ми дійсно піклуємося, щоб кожна ваша чашка була якісною та смачною. Новий вигляд після ребрендингу — та сама атмосфера затишку, заради якої хочеться повертатися знову й знову.</p>
+    <p class="manifesto__sign hand">Ми завжди поруч… далі буде 💚</p>
+  </section>
 
-      <div class="tabs reveal" role="tablist" aria-label="Категорії меню">
-        <button role="tab" aria-selected="true" aria-controls="tab-classic" id="t-classic" class="tab is-active">Класика</button>
-        <button role="tab" aria-selected="false" aria-controls="tab-milk" id="t-milk" class="tab">З молоком</button>
-        <button role="tab" aria-selected="false" aria-controls="tab-cold" id="t-cold" class="tab">Холодні</button>
-        <button role="tab" aria-selected="false" aria-controls="tab-tea" id="t-tea" class="tab">Чай та інше</button>
-        <button role="tab" aria-selected="false" aria-controls="tab-sweet" id="t-sweet" class="tab">Десерти</button>
-      </div>
-
-      <div class="menu__panels">
-        <div class="panel is-active" role="tabpanel" id="tab-classic" aria-labelledby="t-classic">
-          <ul class="menu-list">
-            <li><div><h4>Еспресо</h4><p>Насичений, щільний, з довгим післясмаком</p></div></li>
-            <li><div><h4>Допіо</h4><p>Подвійна порція еспресо для бадьорого старту</p></div></li>
-            <li><div><h4>Американо</h4><p>Еспресо та гаряча вода — чистий смак зерна</p></div></li>
-            <li><div><h4>Фільтр-кава</h4><p>М'яка, прозора, розкриває фруктові ноти</p></div></li>
-          </ul>
-        </div>
-        <div class="panel" role="tabpanel" id="tab-milk" aria-labelledby="t-milk" hidden>
-          <ul class="menu-list">
-            <li><div><h4>Капучино</h4><p>Еспресо та шовковиста молочна пінка</p></div></li>
-            <li><div><h4>Лате</h4><p>Більше молока, ніжніший смак — можна з сиропом</p></div></li>
-            <li><div><h4>Флет вайт</h4><p>Подвійний еспресо з тонким шаром мікропіни</p></div></li>
-            <li><div><h4>Раф</h4><p>Вершковий, оксамитовий, з ваніллю чи авторськими смаками</p></div></li>
-            <li><div><h4>Какао</h4><p>Тепле і затишне — для тих, хто без кофеїну</p></div></li>
-          </ul>
-        </div>
-        <div class="panel" role="tabpanel" id="tab-cold" aria-labelledby="t-cold" hidden>
-          <ul class="menu-list">
-            <li><div><h4>Айс лате</h4><p>Еспресо, молоко, лід — і сироп за бажанням</p></div></li>
-            <li><div><h4>Еспресо-тонік</h4><p>Яскравий, освіжаючий, з цитрусовою кислинкою</p></div></li>
-            <li><div><h4>Айс матча</h4><p>Японський зелений чай з молоком та льодом</p></div></li>
-            <li><div><h4>Лимонади</h4><p>Сезонні смаки, які варто спробувати</p></div></li>
-          </ul>
-        </div>
-        <div class="panel" role="tabpanel" id="tab-tea" aria-labelledby="t-tea" hidden>
-          <ul class="menu-list">
-            <li><div><h4>Листовий чай</h4><p>Чорний, зелений, трав'яний — гості хвалять наш чай 💚</p></div></li>
-            <li><div><h4>Авторські чаї</h4><p>З фруктами, ягодами та прянощами</p></div></li>
-            <li><div><h4>Матча лате</h4><p>М'яка, вершкова, з легкою трав'янистою ноткою</p></div></li>
-          </ul>
-        </div>
-        <div class="panel" role="tabpanel" id="tab-sweet" aria-labelledby="t-sweet" hidden>
-          <ul class="menu-list">
-            <li><div><h4>Круасани</h4><p>Хрусткі, маслянисті — класика до будь-якої кави</p></div></li>
-            <li><div><h4>Сінабони</h4><p>Ароматна кориця та ніжний крем</p></div></li>
-            <li><div><h4>Тортики</h4><p>Ніжні шматочки на будь-який смак</p></div></li>
-            <li><div><h4>Шоколадні десерти</h4><p>Шоколадна оболонка, ніжна начинка з вишнею 🍒</p></div></li>
-          </ul>
-        </div>
-      </div>
-      <p class="menu__quote reveal">«У житті вистачає серйозних рішень, тому хоча б вибір десерту має приносити задоволення» 🤎</p>
+  <!-- DAY TIMELINE -->
+  <section class="day" id="day">
+    <div class="day__head">
+      <p class="label">01 — день у Lifetime</p>
+      <h2>Від першого еспресо<br>до останнього капучино</h2>
+    </div>
+    <div class="track" id="track">
+      <div class="track__line"><span class="track__fill" id="trackFill"></span><span class="track__now" id="trackNow"><i></i><em id="trackNowLabel">зараз</em></span></div>
+      <ol class="stops">
+        <li style="--at:0"><time>08:00</time><h3>Перший еспресо</h3><p>Відчиняємо двері, мелемо зерно, налаштовуємо помел — смак під контролем із першої чашки.</p></li>
+        <li style="--at:.23"><time>11:00</time><h3>Круасан-брейк</h3><p>Хрусткий круасан і капучино — найкраща пауза посеред ранку.</p></li>
+        <li style="--at:.46"><time>14:00</time><h3>Айс лате та ноутбук</h3><p>Затишне місце, де можна сидіти годинами й працювати.</p></li>
+        <li style="--at:.69"><time>17:00</time><h3>Час десерту</h3><p>Сінабони, тортики, шоколад із вишнею — вибір має приносити задоволення.</p></li>
+        <li style="--at:1"><time>21:00</time><h3>До завтра</h3><p>Зачиняємось, щоб зранку знову зустріти вас запашною кавою.</p></li>
+      </ol>
     </div>
   </section>
 
-  <!-- ACADEMY -->
-  <section class="section academy" id="academy">
-    <div class="container academy__grid">
-      <article class="card card--accent reveal">
-        <span class="card__tag">🔑 Навчання</span>
-        <h2>Базовий курс бариста</h2>
-        <p>Індивідуальний курс для новачків прямо у кав'ярні. Чудова можливість спробувати себе у новій сфері або покращити навички, якщо ви вже маєте досвід.</p>
-        <ul class="checks">
-          <li>Теорія кави: зерно, обсмаження, помел</li>
-          <li>Налаштування кавомашини та екстракція</li>
-          <li>Збивання молока та основи латте-арту</li>
-          <li>Класичні напої від еспресо до рафу</li>
-          <li>Практика за баром під наглядом наставника</li>
-        </ul>
-        <a href="https://ig.me/m/lifetime.coffee.vn" class="btn btn--gold" target="_blank" rel="noopener">Записатися в Direct</a>
+  <!-- MENU (receipt) -->
+  <section class="menu" id="menu">
+    <div class="menu__intro">
+      <p class="label label--light">02 — меню</p>
+      <h2>Що смакуємо<br>сьогодні?</h2>
+      <ul class="cats" role="tablist" aria-label="Категорії меню">
+        <li><button role="tab" aria-selected="true" data-cat="0"><small>01</small>Класика</button></li>
+        <li><button role="tab" aria-selected="false" data-cat="1"><small>02</small>З молоком</button></li>
+        <li><button role="tab" aria-selected="false" data-cat="2"><small>03</small>Холодне</button></li>
+        <li><button role="tab" aria-selected="false" data-cat="3"><small>04</small>Чай</button></li>
+        <li><button role="tab" aria-selected="false" data-cat="4"><small>05</small>Солодке</button></li>
+      </ul>
+    </div>
+
+    <div class="receipt-wrap">
+      <article class="receipt" aria-live="polite">
+        <header>
+          <img src="assets/logo.svg" alt="" width="54" height="54">
+          <strong>LIFETIME COFFEE</strong>
+          <span>вул. Чорновола, 29 · Вінниця</span>
+          <span id="receiptDate">ЧЕК № 0001</span>
+        </header>
+        <p class="receipt__cat" id="receiptCat">КЛАСИКА</p>
+        <ul class="receipt__items" id="receiptItems"></ul>
+        <footer>
+          <p>ДУША ........................ 100%</p>
+          <p>КОНТРОЛЬ СМАКУ ............. ✓</p>
+          <p class="receipt__note">Актуальні ціни — у бариста.<br>Дякуємо, що ви з нами!</p>
+          <div class="barcode" aria-hidden="true"></div>
+        </footer>
       </article>
-      <article class="card reveal">
-        <span class="card__tag">🔑 Для бізнесу</span>
-        <h2>Консалтинг кав'ярень</h2>
-        <p>Плануєте відкрити кав'ярню або хочете прокачати вже існуючу? Ділимося власним досвідом — від концепції до чашки.</p>
-        <ul class="checks">
-          <li>Концепція, меню та ціноутворення</li>
-          <li>Підбір обладнання та постачальників</li>
-          <li>Стандарти смаку й технологічні карти</li>
-          <li>Навчання персоналу</li>
-          <li>Ребрендинг та атмосфера простору</li>
-        </ul>
-        <a href="https://ig.me/m/lifetime.coffee.vn" class="btn btn--ghost" target="_blank" rel="noopener">Обговорити проєкт</a>
+      <div class="stamp" aria-hidden="true">КОНТРОЛЬ<br>СМАКУ<br><b>✓</b></div>
+    </div>
+  </section>
+
+  <!-- KEYS -->
+  <section class="keys" id="keys">
+    <div class="keys__head">
+      <p class="label">03 — два ключі</p>
+      <h2>Відкриваємо кавовий світ<br>не лише гостям</h2>
+    </div>
+    <div class="keys__grid">
+      <article class="key-card">
+        <svg class="key-ico" viewBox="0 0 64 64" aria-hidden="true"><circle cx="20" cy="32" r="12"/><circle cx="20" cy="32" r="4"/><path d="M32 32h26M48 32v8M54 32v6"/></svg>
+        <p class="key-card__no">Ключ №1</p>
+        <h3>Базовий курс бариста</h3>
+        <p>Індивідуальне навчання для новачків просто за нашим баром. Спробуйте себе в новій професії або прокачайте навички, якщо вже варите каву.</p>
+        <ol class="steps">
+          <li>Зерно, обсмаження, помел</li>
+          <li>Кавомашина й екстракція еспресо</li>
+          <li>Молоко, текстура, латте-арт</li>
+          <li>Класичні напої — від еспресо до рафу</li>
+        </ol>
+        <a href="https://ig.me/m/lifetime.coffee.vn" target="_blank" rel="noopener" class="pill pill--ink">Записатися в Direct →</a>
+      </article>
+      <article class="key-card key-card--dark">
+        <svg class="key-ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="22" width="22" height="20" rx="10"/><path d="M30 32h26M46 32v8M52 32v6"/></svg>
+        <p class="key-card__no">Ключ №2</p>
+        <h3>Консалтинг кав'ярень</h3>
+        <p>Відкриваєте свою кав'ярню чи хочете перезапустити існуючу? Ділимося досвідом, який перевірили на собі — включно з ребрендингом.</p>
+        <ol class="steps">
+          <li>Концепція, меню, ціноутворення</li>
+          <li>Обладнання та постачальники</li>
+          <li>Стандарти смаку й техкарти</li>
+          <li>Навчання команди</li>
+        </ol>
+        <a href="https://ig.me/m/lifetime.coffee.vn" target="_blank" rel="noopener" class="pill pill--gold">Обговорити проєкт →</a>
       </article>
     </div>
   </section>
 
-  <!-- REVIEWS -->
-  <section class="section reviews" id="reviews">
-    <div class="container">
-      <div class="section__head reveal">
-        <p class="kicker">Відгуки</p>
-        <h2>Що кажуть наші гості</h2>
-      </div>
-      <div class="reviews__grid">
-        <figure class="review reveal">
-          <blockquote>Це моє улюблене місце! Тут відчувається душа! Кава найсмачніша в місті 🔥</blockquote>
-          <figcaption>Олена · гостя кав'ярні</figcaption>
-        </figure>
-        <figure class="review reveal">
-          <blockquote>Тут настільки крута і затишна атмосфера, що зовсім не хочеться йти. Можна сидіти годинами, насолоджуватися моментом і смачною кавою ☕🤍</blockquote>
-          <figcaption>Євгенія · гостя кав'ярні</figcaption>
-        </figure>
-        <figure class="review reveal">
-          <blockquote>Обожнюю цей простір. Тут смачно, якісно і по-домашньому. Відпочиваю і тілом, і душею.</blockquote>
-          <figcaption>Анна · гостя кав'ярні</figcaption>
-        </figure>
-        <figure class="review reveal">
-          <blockquote>Класна кава в затишній атмосфері. Коли я у вашому районі, обов'язково захожу 🩷</blockquote>
-          <figcaption>Інеса · гостя кав'ярні</figcaption>
-        </figure>
-        <figure class="review reveal">
-          <blockquote>Тут дуже затишна атмосфера і смачний чай 😍</blockquote>
-          <figcaption>Марія · гостя кав'ярні</figcaption>
-        </figure>
-        <figure class="review reveal">
-          <blockquote>Так багато залежить від баристи та вміння приготувати дійсно смачний напій — тут це відчувається.</blockquote>
-          <figcaption>Лілія · гостя кав'ярні</figcaption>
-        </figure>
-      </div>
+  <!-- NOTES (reviews) -->
+  <section class="notes" id="notes">
+    <div class="notes__head">
+      <p class="label">04 — записки від гостей</p>
+      <h2>Залишили нам<br>на серветках*</h2>
+      <p class="tiny">*насправді — в коментарях Instagram</p>
+    </div>
+    <div class="board">
+      <figure class="note" style="--r:-4deg"><blockquote>Це моє улюблене місце! Тут відчувається душа! Кава найсмачніша в місті 🔥</blockquote><figcaption>— Олена</figcaption></figure>
+      <figure class="note note--green" style="--r:3deg"><blockquote>Настільки затишно, що зовсім не хочеться йти. Можна сидіти годинами ☕🤍</blockquote><figcaption>— Євгенія</figcaption></figure>
+      <figure class="note" style="--r:-2deg"><blockquote>Тут смачно, якісно і по-домашньому. Відпочиваю і тілом, і душею.</blockquote><figcaption>— Анна</figcaption></figure>
+      <figure class="note note--gold" style="--r:5deg"><blockquote>Класна кава в затишній атмосфері. Коли я у вашому районі — обов'язково захожу 🩷</blockquote><figcaption>— Інеса</figcaption></figure>
+      <figure class="note" style="--r:2deg"><blockquote>Дуже затишна атмосфера і смачний чай 😍</blockquote><figcaption>— Марія</figcaption></figure>
+      <figure class="note note--green" style="--r:-5deg"><blockquote>Дівчата молодчики, хочу сюди на каву 😍</blockquote><figcaption>— гостя з Instagram</figcaption></figure>
     </div>
   </section>
 
-  <!-- INSTAGRAM CTA -->
-  <section class="section insta">
-    <div class="container insta__inner reveal">
-      <div>
-        <p class="kicker">@lifetime.coffee.vn</p>
-        <h2>Більше смачного — в Instagram</h2>
-        <p class="muted">Новинки меню, події, акції та закулісся кав'ярні. Підписуйтесь, щоб нічого не пропустити.</p>
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="visit__info">
+      <p class="label label--light">05 — як знайти</p>
+      <h2>Набережний<br>квартал-2</h2>
+      <p class="addr">Секція 2 · вул. Чорновола, 29 · Вінниця</p>
+
+      <div class="board-flap" id="flap" aria-label="Графік роботи: понеділок—субота 8:00—21:00, неділя 9:00—21:00">
+        <div class="flap-row" data-text="ПН-СБ 08:00-21:00" data-days="1,2,3,4,5,6"></div>
+        <div class="flap-row" data-text="НД    09:00-21:00" data-days="0"></div>
       </div>
-      <div class="insta__links">
-        <a href="https://www.instagram.com/lifetime.coffee.vn/" class="btn btn--gold" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.threads.com/@lifetime.coffee.vn" class="btn btn--ghost" target="_blank" rel="noopener">Threads</a>
+
+      <div class="visit__links">
+        <a class="pill pill--gold" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%D0%B2%D1%83%D0%BB.+%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B2%D0%BE%D0%BB%D0%B0+29+%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F">Прокласти маршрут ↗</a>
+        <a class="pill pill--line" target="_blank" rel="noopener" href="https://www.instagram.com/lifetime.coffee.vn/">Instagram</a>
+        <a class="pill pill--line" target="_blank" rel="noopener" href="https://www.threads.com/@lifetime.coffee.vn">Threads</a>
       </div>
     </div>
-  </section>
-
-  <!-- CONTACTS -->
-  <section class="section contacts" id="contacts">
-    <div class="container contacts__grid">
-      <div class="contacts__info reveal">
-        <p class="kicker">Контакти</p>
-        <h2>Чекаємо на каву</h2>
-        <div class="info-block">
-          <h3>Адреса</h3>
-          <p>Набережний квартал-2 (секція 2)<br>вул. Чорновола, 29, Вінниця</p>
-        </div>
-        <div class="info-block">
-          <h3>Графік роботи</h3>
-          <table class="hours" id="hours">
-            <tr data-days="1,2,3,4,5,6"><td>Понеділок — субота</td><td>8:00 — 21:00</td></tr>
-            <tr data-days="0"><td>Неділя</td><td>9:00 — 21:00</td></tr>
-          </table>
-        </div>
-        <div class="info-block">
-          <h3>Зв'язок</h3>
-          <p><a href="https://ig.me/m/lifetime.coffee.vn" target="_blank" rel="noopener">Написати в Direct</a> · <a href="https://www.instagram.com/lifetime.coffee.vn/" target="_blank" rel="noopener">Instagram</a></p>
-        </div>
-        <a href="https://www.google.com/maps/dir/?api=1&destination=%D0%B2%D1%83%D0%BB.+%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B2%D0%BE%D0%BB%D0%B0+29+%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F" class="btn btn--gold" target="_blank" rel="noopener">Прокласти маршрут</a>
-      </div>
-      <div class="map reveal">
-        <iframe title="Lifetime Coffee на мапі" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=%D0%B2%D1%83%D0%BB.+%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B2%D0%BE%D0%BB%D0%B0+29,+%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F&z=16&output=embed"></iframe>
-      </div>
+    <div class="visit__map">
+      <iframe title="Lifetime на мапі" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=%D0%B2%D1%83%D0%BB.+%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B2%D0%BE%D0%BB%D0%B0+29,+%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F&z=16&output=embed"></iframe>
     </div>
   </section>
-
 </main>
 
-<footer class="footer">
-  <div class="container footer__inner">
-    <a href="#top" class="brand">
-      <img src="assets/logo.svg" alt="" width="36" height="36">
-      <span class="brand__name">Life<span>time</span></span>
-    </a>
-    <p>Кав'ярня з душею 💚 · Вінниця</p>
-    <p class="muted">© <span id="year">2026</span> Lifetime Coffee</p>
+<footer class="foot">
+  <p class="foot__big" aria-hidden="true">lifetime</p>
+  <div class="foot__row">
+    <span>© <span id="year">2026</span> Lifetime Coffee</span>
+    <span class="hand">кав'ярня з душею 💚</span>
+    <a href="#">нагору ↑</a>
   </div>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>
