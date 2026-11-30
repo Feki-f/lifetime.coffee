@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Lifetime Coffee">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6dc8c"/>
+      <stop offset=".45" stop-color="#d4a73a"/>
+      <stop offset="1" stop-color="#9c7420"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#0c1f17"/>
+  <circle cx="60" cy="60" r="55" fill="none" stroke="url(#g)" stroke-width="1.5" opacity=".6"/>
+  <!-- L -->
+  <path d="M24 32h10v48h18v9H24z" fill="url(#g)"/>
+  <!-- T -->
+  <path d="M62 32h36v9H85v48H75V41H62z" fill="url(#g)"/>
+  <!-- bean -->
+  <g transform="translate(57 62) rotate(-25)">
+    <ellipse cx="0" cy="0" rx="7" ry="10" fill="none" stroke="url(#g)" stroke-width="2"/>
+    <path d="M0-9c-3 4 3 9 0 18" fill="none" stroke="url(#g)" stroke-width="1.6"/>
+  </g>
+</svg>
